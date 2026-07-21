@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default user role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>oTCCMW7pIE3fqc3T29fGnOhUZ+JaLF8c+StT7fzSfCE=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_envte_hbc_mobi_0.user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by>
+        <sys_created_on>2026-07-21 18:08:08</sys_created_on>
+        <sys_id>9f5f36183b9acf50466b48c643e45a93</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_envte_hbc_mobi_0.user</sys_name>
+        <sys_package display_value="HBC Mobile Agent" source="x_envte_hbc_mobi_0">935f36183b9acf50466b48c643e45a63</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</sys_scope>
+        <sys_update_name>sys_user_role_9f5f36183b9acf50466b48c643e45a93</sys_update_name>
+        <sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by>
+        <sys_updated_on>2026-07-21 18:08:08</sys_updated_on>
+    </sys_user_role>
+</record_update>

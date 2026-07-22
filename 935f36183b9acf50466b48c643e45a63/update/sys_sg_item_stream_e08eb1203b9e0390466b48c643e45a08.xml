@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_item_stream">
+    <sys_sg_item_stream action="INSERT_OR_UPDATE">
+        <data_item display_value="HBC INC - mine">4ff3bd6c3b1e0390466b48c643e45ab7</data_item>
+        <interleaved_field/>
+        <name>Incidents Assigned To Me - List stream</name>
+        <sys_class_name>sys_sg_item_stream</sys_class_name>
+        <sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by>
+        <sys_created_on>2026-07-22 08:03:15</sys_created_on>
+        <sys_id>e08eb1203b9e0390466b48c643e45a08</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Incidents Assigned To Me - List stream</sys_name>
+        <sys_package display_value="HBC Mobile Agent" source="x_envte_hbc_mobi_0">935f36183b9acf50466b48c643e45a63</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</sys_scope>
+        <sys_update_name>sys_sg_item_stream_e08eb1203b9e0390466b48c643e45a08</sys_update_name>
+        <sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by>
+        <sys_updated_on>2026-07-22 08:03:15</sys_updated_on>
+        <table>incident</table>
+    </sys_sg_item_stream>
+</record_update>

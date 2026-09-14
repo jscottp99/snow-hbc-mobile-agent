@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_details_screen">
+    <sys_sg_details_screen action="DELETE">
+        <available_offline>false</available_offline>
+        <description/>
+        <dynamic_prefetch_count/>
+        <empty_state/>
+        <fetch_type>not_required</fetch_type>
+        <filter/>
+        <hide_filters>false</hide_filters>
+        <hide_screen_name>false</hide_screen_name>
+        <icon/>
+        <name>Details Screen - Details</name>
+        <roles_override/>
+        <sys_class_name>sys_sg_details_screen</sys_class_name>
+        <sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by>
+        <sys_created_on>2026-07-23 15:23:36</sys_created_on>
+        <sys_id>b8eca04d3b9e4b50dedaa8c643e45a24</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Details Screen - Details</sys_name>
+        <sys_package display_value="HBC Mobile Agent" source="x_envte_hbc_mobi_0">935f36183b9acf50466b48c643e45a63</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</sys_scope>
+        <sys_update_name>sys_sg_details_screen_b8eca04d3b9e4b50dedaa8c643e45a24</sys_update_name>
+        <sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by>
+        <sys_updated_on>2026-07-23 15:23:36</sys_updated_on>
+        <table>sc_task</table>
+    </sys_sg_details_screen>
+    <sys_translated_text action="DELETE" query="documentkey=b8eca04d3b9e4b50dedaa8c643e45a24"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</application>
+        <file_path/>
+        <instance_id>4665459e3b166e588d70e0bf55e45a00</instance_id>
+        <instance_name>hbcdev</instance_name>
+        <name>sys_sg_details_screen_b8eca04d3b9e4b50dedaa8c643e45a24</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_details_screen"><sys_sg_details_screen action="INSERT_OR_UPDATE"><available_offline>false</available_offline><description/><dynamic_prefetch_count/><empty_state/><fetch_type>not_required</fetch_type><filter/><hide_filters>false</hide_filters><hide_screen_name>false</hide_screen_name><icon/><name>Details Screen - Details</name><roles_override/><sys_class_name>sys_sg_details_screen</sys_class_name><sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by><sys_created_on>2026-07-23 15:23:36</sys_created_on><sys_id>b8eca04d3b9e4b50dedaa8c643e45a24</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Details Screen - Details</sys_name><sys_package display_value="HBC Mobile Agent" source="x_envte_hbc_mobi_0">935f36183b9acf50466b48c643e45a63</sys_package><sys_policy/><sys_scope display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</sys_scope><sys_update_name>sys_sg_details_screen_b8eca04d3b9e4b50dedaa8c643e45a24</sys_update_name><sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by><sys_updated_on>2026-07-23 15:23:36</sys_updated_on><table>sc_task</table></sys_sg_details_screen><sys_translated_text action="delete_multiple" query="documentkey=b8eca04d3b9e4b50dedaa8c643e45a24"/></record_update>]]></payload>
+        <payload_hash>1803132898</payload_hash>
+        <record_name>Details Screen - Details</record_name>
+        <reverted_from/>
+        <source>4c964b903bdacf50466b48c643e45a26</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by>
+        <sys_created_on>2026-07-23 15:23:36</sys_created_on>
+        <sys_id>30eca04d3b9e4b50dedaa8c643e45a28</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19f8f93330d0000001</sys_recorded_at>
+        <sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by>
+        <sys_updated_on>2026-07-23 15:23:36</sys_updated_on>
+        <type>Details screen</type>
+        <update_guid>f0eca04d7a9e4b504e11ab66f6c79527</update_guid>
+        <update_guid_history>f0eca04d7a9e4b504e11ab66f6c79527:1803132898</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by>
+        <sys_created_on>2026-07-23 15:23:42</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_details_screen">sys_sg_details_screen</sys_db_object>
+        <sys_id>71aba8e25ec24cc088110e56374fae40</sys_id>
+        <sys_metadata>b8eca04d3b9e4b50dedaa8c643e45a24</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Details Screen - Details</sys_name>
+        <sys_package display_value="HBC Mobile Agent" source="x_envte_hbc_mobi_0">935f36183b9acf50466b48c643e45a63</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</sys_scope>
+        <sys_scope_delete display_value="">45709288032f409ba87d20b923bb7ca9</sys_scope_delete>
+        <sys_update_name>sys_sg_details_screen_b8eca04d3b9e4b50dedaa8c643e45a24</sys_update_name>
+        <sys_update_version display_value="sys_sg_details_screen_b8eca04d3b9e4b50dedaa8c643e45a24">30eca04d3b9e4b50dedaa8c643e45a28</sys_update_version>
+        <sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by>
+        <sys_updated_on>2026-07-23 15:23:42</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

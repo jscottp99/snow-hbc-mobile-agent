@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_item_stream">
+    <sys_sg_item_stream action="INSERT_OR_UPDATE">
+        <data_item display_value="HBC SCTASK - mine">9c7a43d43bdacf50466b48c643e45a8b</data_item>
+        <interleaved_field/>
+        <name>Catalog Tasks - List stream</name>
+        <sys_class_name>sys_sg_item_stream</sys_class_name>
+        <sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by>
+        <sys_created_on>2026-07-27 18:33:05</sys_created_on>
+        <sys_id>e79eb59a3b1a8710466b48c643e45ae2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Catalog Tasks - List stream</sys_name>
+        <sys_package display_value="HBC Mobile Agent" source="x_envte_hbc_mobi_0">935f36183b9acf50466b48c643e45a63</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</sys_scope>
+        <sys_update_name>sys_sg_item_stream_e79eb59a3b1a8710466b48c643e45ae2</sys_update_name>
+        <sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by>
+        <sys_updated_on>2026-07-27 18:33:05</sys_updated_on>
+        <table>sc_task</table>
+    </sys_sg_item_stream>
+</record_update>

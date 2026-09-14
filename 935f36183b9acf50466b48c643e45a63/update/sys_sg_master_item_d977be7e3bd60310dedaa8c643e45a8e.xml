@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_master_item">
+    <sys_sg_master_item action="INSERT_OR_UPDATE">
+        <condition_order/>
+        <datasource_table>change_request</datasource_table>
+        <datasource_table_condition/>
+        <embedded_screen display_value="Change request">7a926db7533333009032ddeeff7b1276</embedded_screen>
+        <item_view/>
+        <name>Change Requests - List item config</name>
+        <sys_class_name>sys_sg_master_item</sys_class_name>
+        <sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by>
+        <sys_created_on>2026-07-29 11:58:24</sys_created_on>
+        <sys_id>d977be7e3bd60310dedaa8c643e45a8e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Change Requests - List item config</sys_name>
+        <sys_package display_value="HBC Mobile Agent" source="x_envte_hbc_mobi_0">935f36183b9acf50466b48c643e45a63</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</sys_scope>
+        <sys_update_name>sys_sg_master_item_d977be7e3bd60310dedaa8c643e45a8e</sys_update_name>
+        <sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by>
+        <sys_updated_on>2026-07-29 11:58:24</sys_updated_on>
+        <use_view_config>true</use_view_config>
+        <view_config display_value="Change view config">7a655d7477951110c05d885d9f5a993f</view_config>
+    </sys_sg_master_item>
+</record_update>

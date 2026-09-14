@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_form_screen">
+    <sys_sg_form_screen action="DELETE">
+        <alert/>
+        <available_offline>false</available_offline>
+        <data_item/>
+        <description/>
+        <dynamic_prefetch_count/>
+        <empty_state/>
+        <fetch_type>not_required</fetch_type>
+        <filter/>
+        <hide_filters>false</hide_filters>
+        <hide_screen_name>false</hide_screen_name>
+        <icon/>
+        <item_view/>
+        <name>Catalog Task Record</name>
+        <override_context_with_data_item>false</override_context_with_data_item>
+        <parameter_screen/>
+        <roles_override/>
+        <segments_height>medium</segments_height>
+        <segments_min_width>medium</segments_min_width>
+        <sys_class_name>sys_sg_form_screen</sys_class_name>
+        <sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by>
+        <sys_created_on>2026-07-27 13:25:57</sys_created_on>
+        <sys_id>645834963b928710466b48c643e45a32</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Catalog Task Record</sys_name>
+        <sys_package display_value="HBC Mobile Agent" source="x_envte_hbc_mobi_0">935f36183b9acf50466b48c643e45a63</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</sys_scope>
+        <sys_update_name>sys_sg_form_screen_645834963b928710466b48c643e45a32</sys_update_name>
+        <sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by>
+        <sys_updated_on>2026-07-27 13:25:57</sys_updated_on>
+        <table/>
+        <use_view_config>true</use_view_config>
+        <view_config/>
+    </sys_sg_form_screen>
+    <sys_translated_text action="DELETE" query="documentkey=645834963b928710466b48c643e45a32"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</application>
+        <file_path/>
+        <instance_id>4665459e3b166e588d70e0bf55e45a00</instance_id>
+        <instance_name>hbcdev</instance_name>
+        <name>sys_sg_form_screen_645834963b928710466b48c643e45a32</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_form_screen"><sys_sg_form_screen action="INSERT_OR_UPDATE"><alert/><available_offline>false</available_offline><data_item/><description/><dynamic_prefetch_count/><empty_state/><fetch_type>not_required</fetch_type><filter/><hide_filters>false</hide_filters><hide_screen_name>false</hide_screen_name><icon/><item_view/><name>Catalog Task Record</name><override_context_with_data_item>false</override_context_with_data_item><parameter_screen/><roles_override/><segments_height>medium</segments_height><segments_min_width>medium</segments_min_width><sys_class_name>sys_sg_form_screen</sys_class_name><sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by><sys_created_on>2026-07-27 13:25:57</sys_created_on><sys_id>645834963b928710466b48c643e45a32</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Catalog Task Record</sys_name><sys_package display_value="HBC Mobile Agent" source="x_envte_hbc_mobi_0">935f36183b9acf50466b48c643e45a63</sys_package><sys_policy/><sys_scope display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</sys_scope><sys_update_name>sys_sg_form_screen_645834963b928710466b48c643e45a32</sys_update_name><sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by><sys_updated_on>2026-07-27 13:25:57</sys_updated_on><table/><use_view_config>true</use_view_config><view_config/></sys_sg_form_screen><sys_translated_text action="delete_multiple" query="documentkey=645834963b928710466b48c643e45a32"/></record_update>]]></payload>
+        <payload_hash>1937700491</payload_hash>
+        <record_name>Catalog Task Record</record_name>
+        <reverted_from/>
+        <source>4c964b903bdacf50466b48c643e45a26</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by>
+        <sys_created_on>2026-07-27 17:32:37</sys_created_on>
+        <sys_id>7dc079923bd68710466b48c643e45ac7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fa4a2c0e10000001</sys_recorded_at>
+        <sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by>
+        <sys_updated_on>2026-07-27 17:32:37</sys_updated_on>
+        <type>Record screen</type>
+        <update_guid>205834965a92871023e6f67fba0f7f93</update_guid>
+        <update_guid_history>205834965a92871023e6f67fba0f7f93:-1859337325,205834965a92871023e6f67fba0f7f93:-1859337325</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by>
+        <sys_created_on>2026-07-27 17:33:05</sys_created_on>
+        <sys_db_object display_value="" name="sys_sg_form_screen">sys_sg_form_screen</sys_db_object>
+        <sys_id>2e812284d23a426e90fd77a13acf4ca4</sys_id>
+        <sys_metadata>645834963b928710466b48c643e45a32</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Catalog Task Record</sys_name>
+        <sys_package display_value="HBC Mobile Agent" source="x_envte_hbc_mobi_0">935f36183b9acf50466b48c643e45a63</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</sys_scope>
+        <sys_scope_delete display_value="">45709288032f409ba87d20b923bb7ca9</sys_scope_delete>
+        <sys_update_name>sys_sg_form_screen_645834963b928710466b48c643e45a32</sys_update_name>
+        <sys_update_version display_value="sys_sg_form_screen_645834963b928710466b48c643e45a32">7dc079923bd68710466b48c643e45ac7</sys_update_version>
+        <sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by>
+        <sys_updated_on>2026-07-27 17:33:05</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

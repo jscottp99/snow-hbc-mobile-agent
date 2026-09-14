@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_applet_launcher">
+    <sys_sg_applet_launcher action="INSERT_OR_UPDATE">
+        <access_control_type>user_roles</access_control_type>
+        <active>true</active>
+        <available_offline>false</available_offline>
+        <header_button/>
+        <header_titles/>
+        <hide_empty_sections>true</hide_empty_sections>
+        <name>HBC Home</name>
+        <required_roles/>
+        <search_config display_value="ITSM Mobile Agent Search">b1a3c18a53233300f18dddeeff7b12f5</search_config>
+        <sys_class_name>sys_sg_applet_launcher</sys_class_name>
+        <sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by>
+        <sys_created_on>2026-07-27 23:02:45</sys_created_on>
+        <sys_id>6d5cf2de3b5e8710466b48c643e45af5</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Hudson Bay Capital Management</sys_name>
+        <sys_package display_value="HBC Mobile Agent" source="x_envte_hbc_mobi_0">935f36183b9acf50466b48c643e45a63</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</sys_scope>
+        <sys_update_name>sys_sg_applet_launcher_6d5cf2de3b5e8710466b48c643e45af5</sys_update_name>
+        <sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by>
+        <sys_updated_on>2026-08-05 15:25:06</sys_updated_on>
+        <title>Hudson Bay Capital Management</title>
+    </sys_sg_applet_launcher>
+</record_update>

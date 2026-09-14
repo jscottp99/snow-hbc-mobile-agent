@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_navigation_section_m2m_destination">
+    <sys_sg_navigation_section_m2m_destination action="INSERT_OR_UPDATE">
+        <navigation_section display_value="Tickets">6d5cf2de3b5e8710466b48c643e45afd</navigation_section>
+        <navigation_section_destination display_value="My Groups Unassigned Tickets">b9e2b6b63bd60310dedaa8c643e45ac9</navigation_section_destination>
+        <order>300</order>
+        <sys_class_name>sys_sg_navigation_section_m2m_destination</sys_class_name>
+        <sys_created_by>sparrish@hudsonbaycapital.com</sys_created_by>
+        <sys_created_on>2026-07-30 06:22:35</sys_created_on>
+        <sys_id>3b24368b3bde4310dedaa8c643e45a70</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="HBC Mobile Agent" source="x_envte_hbc_mobi_0">935f36183b9acf50466b48c643e45a63</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="HBC Mobile Agent">935f36183b9acf50466b48c643e45a63</sys_scope>
+        <sys_update_name>sys_sg_navigation_section_m2m_destination_3b24368b3bde4310dedaa8c643e45a70</sys_update_name>
+        <sys_updated_by>sparrish@hudsonbaycapital.com</sys_updated_by>
+        <sys_updated_on>2026-09-14 04:34:47</sys_updated_on>
+    </sys_sg_navigation_section_m2m_destination>
+</record_update>
